@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "artifactId": "site-a-sunrise-20261210T2244Z-three-day-path",
+  "rawFile": "eval/archive/site-a/sunrise-20261210T2244Z/three-day-2026-12-08T02-47-19.980Z.path.json",
+  "sha256": "badca723ee7cff6bcc6893d3acf04f5a7bda69128e1677adea762302dc3552f7",
+  "requestUrl": "https://api.open-meteo.com/v1/forecast?latitude=23.35%2C23.15%2C22.95%2C22.75%2C22.55%2C22.35%2C22.15%2C21.95%2C21.75&longitude=116.75%2C117.15%2C117.65%2C118.05%2C118.55%2C118.95%2C119.35%2C119.85%2C120.25&hourly=cloud_cover_low%2Ccloud_cover_mid%2Ccloud_cover_high&models=gfs_global&forecast_days=7&timezone=GMT&timeformat=unixtime",
+  "source": {
+    "id": "open-meteo-gfs",
+    "provider": "Open-Meteo",
+    "endpointId": "forecast-v1",
+    "model": "gfs_global",
+    "kind": "operational-forecast",
+    "runInitializedAtUtc": null,
+    "availableAtUtc": null,
+    "retrievedAtUtc": "2026-12-08T02:47:21.037Z",
+    "publicationEvidence": "captured-live",
+    "attribution": "Weather data by Open-Meteo / NOAA GFS · CC-BY 4.0；本应用组织字段并展示数据。"
+  },
+  "sourceEvidenceRef": "captured-live by scripts/capture-forecast-archive.mjs; contract=open-meteo-gfs-clouds-gmt/1; retrievedAtUtc=2026-12-08T02:47:21.037Z; HTTP Date header=Tue, 08 Dec 2026 02:47:21 GMT; model run time not provided by the response, left null."
+}
